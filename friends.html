@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    
+    <!-- Demo styles -->
+    <style>
+        html,
+        body {
+            position: relative;
+            height: 100%;
+        }
+        
+        body {
+            background: #444;
+            font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+            font-size: 14px;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .swiper {
+            width: 300px;
+            height: 300px;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            margin-left: -150px;
+            margin-top: -150px;
+        }
+        
+        .swiper-slide {
+            background-position: center;
+            background-size: cover;
+        }
+        
+        .swiper-slide img {
+            display: block;
+            width: 100%;
+        }
+
+        .hero {
+            padding-block: 222px 500px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    
+    
+    <header class="site-header">
+        <div class="container">
+            
+            
+            <div class="header-wrapper">
+                
+                
+                 <li class="navbar-item">
+                           <a href=""></a>
+                    </li>
+                
+                
+                
+                <nav class="navbar" data-aos="slide-down">
+                    
+                    <ul class="navbar-list">
+                        
+                        <li class="navbar-item">
+                            <a class="navbar-link " href="./index.html" >
+                                про меня
+                            </a>
+                        </li>
+                        
+                        
+                        <li class="navbar-item">
+                            <a class="navbar-link" href="./family.html" >
+                                моя семья
+                            </a>
+                        </li>
+                        
+                        
+                        
+                        <li class="navbar-item">
+                            <a class="navbar-link" href="./projects.html">
+                                мои работы
+                            </a>
+                        </li>
+                        
+                        
+                        <li class="navbar-item">
+                            <a class="navbar-link active" href="./friends.html" >
+                                мои друзья
+                            </a>
+                        </li>
+                        
+                        
+                    </ul>
+                    
+                </nav>
+                
+                
+                
+                
+                <div class="header-box">
+                    <label for="modal-toggle" class="account-btn">
+                        <img class="account-img" width="40" src="./account.svg" alt="">
+                    </label>
+                    
+                    <input type="checkbox" id="modal-toggle" />
+                    
+                    <div class="modal">
+                        <div class="modal-content">
+                            <label for="modal-toggle" class="close-btn">&times;</label>
+                            
+                            <h2>Вход</h2>
+                            
+                            <form>
+                                <input type="email" placeholder="Email" required>
+                                <input type="password" placeholder="Parol" required>
+                                <button type="submit">Вход</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+        </div>
+    </header>
+    
+    
+    
+    <main class="site-main">
+        <section class="hero">
+            <div class="container">
+                
+                
+                
+                
+                
+                
+                <!-- Swiper -->
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="./Aziz.jpg" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./Abror.jpg" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./Asilbek.jpg" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./Ilyos.jpg" />
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            </div>
+        </section>
+        
+    </main>
+    
+    
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-wrapper">
+                
+                <a class="footer-logo-link" href="">
+                    Сайфуллох
+                </a>
+                
+                <ul class="footer-list">
+                    
+                    <li class="footer-item" data-aos="">
+                        <a class="footer-link" href="./index.html" >
+                            про меня
+                        </a>
+                    </li>
+                    
+                    
+                    <li class="footer-item" data-aos="" >
+                        <a class="footer-link" href="./family.html">
+                            
+                            моя семья
+                            
+                        </a>
+                        
+                    </li>
+                    
+                    
+                    
+                    <li class="footer-item" data-aos="" >
+                        <a class="footer-link" href="./projects.html">
+                            мои работы
+                        </a>
+                    </li>
+                    
+                    
+                    <li class="footer-item" data-aos="" >
+                        <a class="footer-link" href="./friends.html" >
+                            мои друзья
+                        </a>
+                    </li>
+                    
+                    
+                </ul>
+                
+                
+            </div>
+            
+            
+        </div>
+        
+    </footer>
+    
+    
+    
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <script>
+        AOS.init();
+    </script>
+    
+    
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            effect: "cube",
+            grabCursor: true,
+            cubeEffect: {
+                shadow: true,
+                slideShadows: true,
+                shadowOffset: 20,
+                shadowScale: 0.94,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+            },
+        });
+    </script>
+    
+    
+</body>
+</html>
